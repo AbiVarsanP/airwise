@@ -19,7 +19,7 @@ data "aws_iam_policy_document" "github_actions_trust" {
     condition {
       test     = "StringEquals"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:AbiVarsanP/airwise:ref:refs/heads/main"]
+      values   = ["repo:AbiVarsanP@134048928/airwise@1501669476:ref:refs/heads/main"]
     }
   }
 }
