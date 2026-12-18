@@ -1,0 +1,217 @@
+.planner-section {
+  margin-bottom: 36px;
+  padding: 26px;
+  border: 1px solid #e5ece6;
+  border-radius: 15px;
+  background: white;
+}
+
+.planner-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.planner-heading h2 {
+  margin: 0;
+  color: #294638;
+  font: 700 22px "Manrope", sans-serif;
+  letter-spacing: -0.6px;
+}
+
+.planner-heading p:last-child {
+  margin: 8px 0 0;
+  color: #829087;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.planner-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 11px;
+  background: #e8f5ed;
+  color: #32845f;
+}
+
+.planner-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.planner-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.planner-controls label > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #64796d;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.planner-controls select {
+  width: 100%;
+  min-height: 43px;
+  padding: 0 12px;
+  border: 1px solid #e1e9e2;
+  border-radius: 8px;
+  background: #fbfdfb;
+  color: #294638;
+  font: inherit;
+  font-size: 13px;
+}
+
+.planner-results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.planner-results-heading h3 {
+  margin: 0;
+  color: #405e4e;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.planner-results-heading > span {
+  color: #89968e;
+  font-size: 11px;
+}
+
+.planner-window-list {
+  display: grid;
+  gap: 12px;
+}
+
+.planner-window {
+  padding: 18px;
+  border: 1px solid #e9eee9;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.planner-window-best {
+  border-color: #b9ddc6;
+  background: #f8fcf9;
+}
+
+.planner-window-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.planner-window-label {
+  color: #718278;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.planner-window h4 {
+  margin: 5px 0 0;
+  color: #294638;
+  font: 700 19px "Manrope", sans-serif;
+}
+
+.planner-window-rank {
+  color: #819087;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.planner-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.planner-metrics > div {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.planner-metrics span {
+  width: 100%;
+  color: #829087;
+  font-size: 11px;
+}
+
+.planner-metrics strong {
+  color: #405e4e;
+  font-size: 17px;
+  font-variant-numeric: tabular-nums;
+}
+
+.planner-metrics small {
+  color: #89968e;
+  font-size: 10px;
+}
+
+.planner-empty {
+  padding: 24px 16px;
+  border: 1px dashed #dce6dd;
+  border-radius: 10px;
+  color: #829087;
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.planner-disclaimer {
+  margin: 19px 0 0;
+  color: #839087;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .planner-section {
+    padding: 19px 14px;
+  }
+
+  .planner-heading h2 {
+    font-size: 19px;
+  }
+
+  .planner-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-results-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .planner-window {
+    padding: 15px;
+  }
+
+  .planner-metrics {
+    gap: 8px;
+  }
+
+  .planner-metrics strong {
+    font-size: 15px;
+  }
+}

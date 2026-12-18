@@ -1,0 +1,120 @@
+.comparison-section {
+  margin-bottom: 36px;
+  padding: 26px;
+  border: 1px solid #e5ece6;
+  border-radius: 15px;
+  background: white;
+}
+
+.comparison-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.comparison-heading h2 {
+  margin: 0;
+  font: 700 22px "Manrope", sans-serif;
+  letter-spacing: -0.6px;
+}
+
+.comparison-heading p:last-child {
+  margin: 8px 0 0;
+  color: #829087;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.comparison-count {
+  flex-shrink: 0;
+  color: #75857d;
+  font-size: 12px;
+}
+
+.comparison-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.comparison-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 16px 14px;
+  border-bottom: 1px solid #edf1ed;
+}
+
+.comparison-table thead th {
+  background: #f7faf7;
+  color: #657a6d;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.comparison-table thead th small {
+  display: block;
+  margin-top: 5px;
+  color: #9aa69e;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.comparison-table tbody th {
+  color: #294638;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.comparison-table td {
+  color: #405e4e;
+  font-size: 13px;
+}
+
+.comparison-value {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.comparison-value strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.comparison-lowest {
+  padding: 4px 7px;
+  border-radius: 5px;
+  background: #e8f5ed;
+  color: #32845f;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.comparison-unavailable {
+  color: #a5afa8;
+}
+
+.comparison-note {
+  margin: 17px 0 0;
+  color: #839087;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .comparison-section {
+    padding: 19px 14px;
+  }
+
+  .comparison-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
